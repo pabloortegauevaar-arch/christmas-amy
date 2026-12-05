@@ -3,7 +3,7 @@
 </style></head><body><header><div><b>✦ CHRISTMAS.EXE</b><br><small>AMY EDITION / 2026</small></div><button onclick="music()">♫ Rude — MAGIC!</button></header><main><section class="hero"><div class="eyebrow">ACCESO EXCLUSIVO · AMY</div><h1>December, with you.</h1><p>Un universo de pequeños secretos, aventuras y momentos que todavía nos quedan por vivir.</p><div id="count"></div><div class="stats" id="stats"></div><div class="progress"><div id="bar"></div></div></section><nav id="nav"></nav><section id="view"></section></main><footer>Hecho para ti, con amor. <button class="secret" onclick="secret()" aria-label="Estrella misteriosa">✦</button></footer><dialog id="modal"></dialog><div id="toast" role="status"></div><audio id="song" loop src="rude.mp3"></audio><script>
 // CONFIGURACIÓN: cambia el año, añade fotos y sustituye las cartas por las tuyas.
 const YEAR=2026, PASSWORD='13/01/2026';
-const PHOTOS=Array.from({length:12},(_,i)=>`fotos/${i+1}.jpg`);
+const PHOTOS=Array.from({length:12},(_,i)=>`${i+1}.jpg`);
 const raw=`¿Mi color favorito?|Morado|Azul|Rojo|Negro
 ¿Mi videojuego favorito?|Fortnite|Roblox|Minecraft|GTA V
 ¿Qué me gusta más de ti?|Todo, especialmente tus ojos|Tu cabello|Tus manos|Tu voz
